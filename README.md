@@ -7,6 +7,12 @@ A modern, high-performance React application for generating AI-powered images wi
 ![Vite](https://img.shields.io/badge/Vite-6.2.0-purple?style=for-the-badge&logo=vite)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0.12-38B2AC?style=for-the-badge&logo=tailwind-css)
 
+## 🌐 Live Demo
+
+**[🚀 View Live Demo](https://ai-gen-pi.vercel.app/)**
+
+Experience the optimized AI Image Generator App with all performance enhancements in action!
+
 ## ✨ Features
 
 ### 🚀 Performance Optimizations
